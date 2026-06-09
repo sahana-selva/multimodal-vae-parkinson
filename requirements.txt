@@ -1,0 +1,36 @@
+# Core ML and data science
+torch
+torchvision
+scikit-learn
+imbalanced-learn
+pandas
+numpy
+scipy
+
+# Explainability / XAI
+shap
+lime
+grad-cam
+
+# Visualization
+matplotlib
+seaborn
+umap-learn
+
+# Gradient boosting baselines
+xgboost
+lightgbm
+
+# Model export and visualization
+torchviz
+onnx
+netron
+
+# Kaggle dataset download
+kaggle
+
+# Image processing
+Pillow
+
+# Note: graphviz is installed via apt-get in Cell 1 (system package, not pip)
+# Run in Colab:  !apt-get install -y graphviz --quiet
